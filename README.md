@@ -1,6 +1,6 @@
 [![MIT License](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![CC-BY 4.0](https://img.shields.io/badge/Data-CC--BY_4.0-lightgrey.svg)](LICENSE-data)
-![Last Updated](https://img.shields.io/badge/updated-2026--11--02-success)
+![Last Updated](https://img.shields.io/badge/updated-2026--12--18-success)
 
 # Organizational Schema Theory -- Research Papers
 
@@ -10,7 +10,7 @@ Research publications on Organizational Schema Theory (orgschema), a reverse-des
 
 | Paper | Status |
 |-------|--------|
-| [The Organizational Schema Theory: Test-Driven Business Design](organizational-schema-theory/paper.md) | Working paper v2.1.0, Apr 2026 — [DOI](https://doi.org/10.5281/zenodo.18946043) |
+| [Machine-Checkable Acceptance Contracts for Organizational Design: A Design-Science Theory of Specification Cascades](organizational-schema-theory/paper.md) | Working paper v2.1.1, Nov 2026 — [DOI](https://doi.org/10.5281/zenodo.18946043) |
 | [The OrgSchema Audit: A Six-Level Diagnostic for Specification-Driven Organizations](orgschema-audit/paper.md) | Working paper v1.1.0, Apr 2026 — [DOI](https://doi.org/10.5281/zenodo.19555201) |
 | [The Projection Cascade: Why Reorganizations Fail When the Specification Cascade Doesn't](projection-paper/paper.md) | Working paper v2.2.0 — [DOI](https://doi.org/10.5281/zenodo.19145205) |
 | [Verification as Operator: Spectral Projection, Rank Deficiencies, and the Persistence of the Audit Society](verification-as-operator/paper.md) | Preprint v1.1.0, May 2026 — [DOI](https://doi.org/10.5281/zenodo.19778588) |
@@ -62,11 +62,11 @@ Develops a six-tier ontology of the acquisition target — Owner Intent, Busines
 - [Read on GitHub](six-tier-ontology/paper.md)
 - [Preprint (DOI)](https://doi.org/10.5281/zenodo.19895813)
 
-### The Organizational Schema Theory (Zharnikov 2026c)
+### Machine-Checkable Acceptance Contracts for Organizational Design (Zharnikov 2026i)
 
-Introduces the orgschema methodology: a six-level TDD cascade (customer experience contracts, signal requirements, process contracts, procedures, input specifications, sourcing requirements) where each level functions as the acceptance test for the level below it. Demonstrated through a complete specialty coffee operation (Spectra Coffee) specified across all six levels. Evaluated by five independent expert reviewers. Discusses implications for franchise models, organizational openness, and cross-industry perception transplant.
+Develops Organizational Schema Theory (OST) as a design-science artifact: a six-level specification cascade in which stakeholder-experience contracts function as acceptance tests, signal requirements as integration tests, and process contracts as unit tests, with executor-invariance and continuous validation. The artifact is stated as six design principles, four mechanisms, and six boundary conditions, and formalized as a typed directed acyclic justification graph on which traceability, waste, cascade-compression, and reference-class relativity are decidable or falsifiable properties. It is evaluated analytically, through two independent industry cases, and through a public demonstration corpus, with no controlled-outcome claim.
 
-**Keywords**: test-driven development, business design, configuration management, design science research, declarative process management, organizational specification
+**Keywords**: design science research, organizational design, acceptance testing, specification cascade, backward traceability, executor-invariance
 
 - [Read on GitHub](organizational-schema-theory/paper.md)
 - [Preprint (DOI)](https://doi.org/10.5281/zenodo.18946043)
@@ -93,10 +93,11 @@ Introduces a structured diagnostic protocol that evaluates organizational specif
 
 ```bibtex
 @article{zharnikov2026ost,
-  title={The Organizational Schema Theory: Test-Driven Business Design},
+  title={Machine-Checkable Acceptance Contracts for Organizational Design: A Design-Science Theory of Specification Cascades},
   author={Zharnikov, Dmitry},
   year={2026},
-  url={https://github.com/spectralbranding/orgschema-papers}
+  doi={10.5281/zenodo.18946043},
+  url={https://doi.org/10.5281/zenodo.18946043}
 }
 ```
 
@@ -183,7 +184,7 @@ orgschema-papers/
 |   |-- figures/.gitkeep
 |   |-- tables/.gitkeep
 |   `-- logs/.gitkeep                  <- hub_run.log lands here
-|-- organizational-schema-theory/      <- Zharnikov 2026c
+|-- organizational-schema-theory/      <- Zharnikov 2026i
 |-- orgschema-audit/                   <- Zharnikov 2026
 |-- verification-as-operator/          <- Zharnikov 2026ae
 |-- org-as-metadata/                   <- organizational metamerism
@@ -236,7 +237,7 @@ Machine-readable form: [`CITATION.cff`](CITATION.cff). GitHub renders a "Cite th
 
 For individual papers, cite the concept DOI listed in the paper table at the top of this README, or use the per-paper `CITATION.cff`. Selected concept DOIs:
 
-- Organizational Schema Theory (Zharnikov 2026c): [10.5281/zenodo.18946043](https://doi.org/10.5281/zenodo.18946043)
+- Organizational Schema Theory (Zharnikov 2026i): [10.5281/zenodo.18946043](https://doi.org/10.5281/zenodo.18946043)
 - OrgSchema Audit: [10.5281/zenodo.19555201](https://doi.org/10.5281/zenodo.19555201)
 - Verification as Operator (2026ae): [10.5281/zenodo.19778588](https://doi.org/10.5281/zenodo.19778588)
 - Organizational Metamerism: [10.5281/zenodo.19869871](https://doi.org/10.5281/zenodo.19869871)
@@ -254,4 +255,4 @@ This hub adopts the dual-licence discipline defined in `PUBLIC_MIRROR_STANDARD.m
 
 Per-paper subdirectories inherit this licence pairing unless they declare otherwise.
 
-*Last updated: 2026-07-03*
+*Last updated: 2026-12-18*
