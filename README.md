@@ -10,7 +10,7 @@ Research publications on Organizational Schema Theory (orgschema), a reverse-des
 
 | Paper | Status |
 |-------|--------|
-| [The Organizational Schema Theory: Test-Driven Business Design](organizational-schema-theory/paper.md) | Working paper v2.1.0, Apr 2026 — [DOI](https://doi.org/10.5281/zenodo.18946043) |
+| [Machine-Checkable Acceptance Contracts for Organizational Design: A Design-Science Theory of Specification Cascades](organizational-schema-theory/paper.md) | Working paper v2.1.0, Apr 2026 — [DOI](https://doi.org/10.5281/zenodo.18946043) |
 | [The OrgSchema Audit: A Six-Level Diagnostic for Specification-Driven Organizations](orgschema-audit/paper.md) | Working paper v1.1.0, Apr 2026 — [DOI](https://doi.org/10.5281/zenodo.19555201) |
 | [The Projection Cascade: Why Reorganizations Fail When the Specification Cascade Doesn't](projection-paper/paper.md) | Working paper v2.2.0 — [DOI](https://doi.org/10.5281/zenodo.19145205) |
 | [Verification as Operator: Spectral Projection, Rank Deficiencies, and the Persistence of the Audit Society](verification-as-operator/paper.md) | Preprint v1.1.0, May 2026 — [DOI](https://doi.org/10.5281/zenodo.19778588) |
