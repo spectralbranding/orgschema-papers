@@ -346,7 +346,7 @@ No funding was received for this research.
 
 ## Data and Code Availability
 
-The demonstration specification corpus and the validation tooling referenced in Section 8.3 are publicly inspectable. The concept DOI for this work is [10.5281/zenodo.18946043](https://doi.org/10.5281/zenodo.18946043); this version (v2.1.0) is archived at [10.5281/zenodo.21623169](https://doi.org/10.5281/zenodo.21623169).
+The demonstration specification corpus and the validation tooling referenced in Section 8.3 are publicly inspectable. The concept DOI for this work is [10.5281/zenodo.18946043](https://doi.org/10.5281/zenodo.18946043); this version (v2.1.1) is archived at [10.5281/zenodo.24121786](https://doi.org/10.5281/zenodo.24121786).
 
 ## References
 
